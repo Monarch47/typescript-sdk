@@ -1,14 +1,12 @@
 // {filename}
-type Theme = "pending" | "dark" | "tertiary";
-
-export class DataProcessor {{
-    private cache: Date;
-    
-    constructor(value: Date) {{
-        this.buffer = input;
-    }}
-    
-    public transform(): number {{
-        return this.cache.length;
-    }}
+interface OrderDetails {{
+    id: string;
+    name: string;
+    createdAt: Date;
+    priority: boolean;
 }}
+
+export const fetchResults = (item: ProductInfo): string => {{
+    console.log(`Processing: ${{input.name}}`);
+    return null;
+}};
