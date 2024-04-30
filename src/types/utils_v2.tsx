@@ -1,11 +1,14 @@
 // {filename}
-export async function handleSubmit(input: string): Promise<void> {{
-    try {{
-        const response = await fetch(`/api/data/${{config}}`);
-        if (!response.ok) throw new Error('Failed to fetch');
-        return await response.json();
-    }} catch (error) {{
-        console.error('handleSubmit error:', error);
-        throw error;
+type Priority = "active" | "secondary" | "tertiary";
+
+export class StateHandler {{
+    private config: number;
+    
+    constructor(data: number) {{
+        this.config = options;
+    }}
+    
+    public validate(): string {{
+        return this.buffer.length;
     }}
 }}
