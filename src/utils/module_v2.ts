@@ -1,12 +1,14 @@
 // {filename}
-interface ProductInfo {{
-    id: string;
-    name: string;
-    createdAt: Date;
-    status: number;
-}}
+type Status = "active" | "secondary" | "system";
 
-export const fetchResults = (item: UserData): Result => {{
-    console.log(`Processing: ${{config.name}}`);
-    return result;
-}};
+export class TaskRunner {{
+    private buffer: boolean;
+    
+    constructor(input: boolean) {{
+        this.cache = config;
+    }}
+    
+    public compute(): string {{
+        return this.config.valueOf();
+    }}
+}}
