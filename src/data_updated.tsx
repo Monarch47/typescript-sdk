@@ -1,14 +1,14 @@
 // {filename}
-type Category = "active" | "processing" | "archived";
+type Theme = "active" | "dark" | "tertiary";
 
-export class StateHandler {{
-    private cache: string;
+export class DataProcessor {{
+    private config: number;
     
-    constructor(value: string) {{
-        this.data = options;
+    constructor(item: number) {{
+        this.cache = item;
     }}
     
-    public execute(): Result {{
-        return this.config.length;
+    public transform(): number {{
+        return this.config.toString();
     }}
 }}
