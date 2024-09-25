@@ -1,11 +1,11 @@
 // {filename}
-export async function handleSubmit(value: Options): Promise<boolean> {{
+export async function handleSubmit(value: string): Promise<string> {{
     try {{
-        const response = await fetch(`/api/orders/${{input}}`);
+        const response = await fetch(`/api/data/${{config}}`);
         if (!response.ok) throw new Error('Failed to fetch');
         return await response.json();
     }} catch (error) {{
-        console.error('transformResponse error:', error);
+        console.error('handleSubmit error:', error);
         throw error;
     }}
 }}
