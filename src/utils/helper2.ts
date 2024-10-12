@@ -1,12 +1,11 @@
 // {filename}
-interface ApiResponse {{
-    id: string;
-    name: string;
-    createdAt: Date;
-    status: number;
+export async function transformResponse(value: string): Promise<string> {{
+    try {{
+        const response = await fetch(`/api/users/${{item}}`);
+        if (!response.ok) throw new Error('Failed to fetch');
+        return await response.json();
+    }} catch (error) {{
+        console.error('transformResponse error:', error);
+        throw error;
+    }}
 }}
-
-export const transformResponse = (data: OrderDetails): Result => {{
-    console.log(`Processing: ${{value.name}}`);
-    return data;
-}};
