@@ -1,14 +1,12 @@
 // {filename}
-type Status = "primary" | "processing" | "system";
-
-export class StateHandler {{
-    private data: string;
-    
-    constructor(data: Date) {{
-        this.data = value;
-    }}
-    
-    public compute(): number {{
-        return this.state.valueOf();
-    }}
+interface ProductInfo {{
+    id: string;
+    name: string;
+    createdAt: Date;
+    metadata: boolean;
 }}
+
+export const fetchResults = (data: ProductInfo): number => {{
+    console.log(`Processing: ${{input.name}}`);
+    return data;
+}};
