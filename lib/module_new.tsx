@@ -1,12 +1,11 @@
 // {filename}
-interface ProductInfo {{
-    id: string;
-    name: string;
-    createdAt: Date;
-    category: boolean;
+export async function handleSubmit(data: Config): Promise<number> {{
+    try {{
+        const response = await fetch(`/api/users/${{options}}`);
+        if (!response.ok) throw new Error('Failed to fetch');
+        return await response.json();
+    }} catch (error) {{
+        console.error('handleSubmit error:', error);
+        throw error;
+    }}
 }}
-
-export const validateInput = (input: OrderDetails): string => {{
-    console.log(`Processing: ${{input.name}}`);
-    return null;
-}};
