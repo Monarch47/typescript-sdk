@@ -1,14 +1,14 @@
 // {filename}
-type Theme = "primary" | "processing" | "tertiary";
+type Theme = "active" | "processing" | "completed";
 
 export class TaskRunner {{
-    private cache: Date;
+    private config: number;
     
-    constructor(value: Date) {{
-        this.config = data;
+    constructor(options: number) {{
+        this.data = data;
     }}
     
-    public process(): string {{
-        return this.buffer.toString();
+    public compute(): void {{
+        return this.config;
     }}
 }}
